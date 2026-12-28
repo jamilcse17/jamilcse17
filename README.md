@@ -1,40 +1,89 @@
-# 👋 Hi,  I’m jamil.I do content on Software Design, Development,Problem solving ,Database,Software Quality assurence(SQA) and Networking as well. I really enjoy learning languages and frameworks and very excited in networking and Wireless communication releted issues.Currently I also work on fronted releted issues.
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=jamilcse17&show_icons=true) 
+# MAHMUD JAMIL
 
-My Programming language Skill: C/C++/PYTHON/SQL/PHP/ HTML/CSS
+**Data Analyst · ICT Researcher · Software Engineer**  
+Sydney, Australia | MIT Sydney Lab
 
-Networking Skill: Cisco
+[**Live portfolio**](https://jamilcse17.github.io/Mahmud-Jamil-Portfolio/) · [LinkedIn](https://www.linkedin.com/in/mahmudjamil/) · [All repositories](https://github.com/jamilcse17?tab=repositories)
 
-- 🔭 I’m currently working on this page. 
+## About me
 
+I'm an ICT researcher and software engineering graduate with a Master of Data Analytics. My work spans software development, data analysis, technical troubleshooting, and applied ICT research. I'm currently pursuing a Master by Research in ICT at Melbourne Institute of Technology, Sydney.
 
+## Research
 
-[<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/github.svg' alt='github' height='40'>](https://github.com/jamilcse17)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg' alt='linkedin' height='40'>](https://www.linkedin.com/in/mahmudjamil/)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/facebook.svg' alt='facebook' height='40'>](https://www.facebook.com/mahmudjamil)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/instagram.svg' alt='instagram' height='40'>](https://www.instagram.com/mahmud8962/)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/twitter.svg' alt='twitter' height='40'>](https://twitter.com/mahmudjamil33)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/stackoverflow.svg' alt='stackoverflow' height='40'>](https://stackoverflow.com/users/mahmudjamil)  
+**[From Prototype to Platform: Measuring the Commercial Viability of Digital Assets](https://github.com/jamilcse17/MR-603-THESIS-I)**
 
-<a href='https://archiveprogram.github.com/'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/acbadge.gif' width='40' height='40'></a> <a href='https://docs.github.com/en/developers'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/devbadge.gif' width='40' height='40'></a> <a href='https://github.com/pricing'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/pro.gif' width='40' height='40'></a> <a href='https://stars.github.com/'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/starbadge.gif' width='35' height='35'></a> <a href='https://docs.github.com/en/github/supporting-the-open-source-community-with-github-sponsors'><img src='https://raw.githubusercontent.com/acervenky/animated-github-badges/master/assets/sponsorbadge.gif' width='35' height='35'></a> 
+My ongoing research proposes a Commercial Viability Index (CVI) for assessing digital asset readiness across software architecture quality, technical debt management, API maturity, organisational readiness, platform governance and digital transformation capability. Methods include quantitative research, PLS-SEM, SmartPLS and SPSS.
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=jamilcse17)](https://github.com/ryo-ma/github-profile-trophy)
+[Research overview and dashboard prototype](https://jamilcse17.github.io/Mahmud-Jamil-Portfolio/#research)
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=jamilcse17)](https://github.com/jamilcse17/github-readme-stats)
+## Technical skills
 
-![GitHub Activity Graph](https://activity-graph.herokuapp.com/graph?username=jamilcse17)  
+| Area | Tools and methods |
+| --- | --- |
+| Data analytics | Python, R, SQL, Tableau, statistical analysis, data visualisation, machine learning fundamentals |
+| Software engineering | C, C++, Python, OOP, debugging, software testing, QA, algorithms |
+| Web development | HTML5, CSS3, Bootstrap, responsive design |
+| Databases | SQL, relational databases, database design |
+| Networks and cybersecurity | Cisco, network design, firewall configuration, troubleshooting |
+| Research | SmartPLS, IBM SPSS, PLS-SEM, measurement model validation |
+| Other tools | GitHub, Arduino, OpenGL/GLUT, ANTLR, technical documentation |
 
+## Featured work and project catalogue
 
-![GitHub metrics](https://metrics.lecoq.io/jamilcse17)  
+The full portfolio includes academic projects, research, and earlier technical work. Where an existing public repository matches a portfolio entry, it is linked below. Other entries are listed for context rather than presented as source code.
 
-![GitHub streak stats](https://github-readme-streak-stats.herokuapp.com/?user=jamilcse17)  
+| Project | Area | Repository / portfolio |
+| --- | --- | --- |
+| Commercial Viability Index (CVI) | Research | [Thesis](https://github.com/jamilcse17/MR-603-THESIS-I) |
+| Optimising Australian Traffic Flow | Data analytics | [Portfolio](https://jamilcse17.github.io/Mahmud-Jamil-Portfolio/#featured) |
+| Lung Cancer Detection | Machine learning | [Repository](https://github.com/jamilcse17/lung_cancer_detection_by_-machine-learning) |
+| Local Bus Route Finder | Software development | [Repository](https://github.com/jamilcse17/bus-route-finder-php) |
+| Vendor E-Shop Management System | Software testing | Portfolio |
+| ARP Spoofing & Detection | Cybersecurity study | Portfolio |
+| University Networking System | Network design | [Repository](https://github.com/jamilcse17/networking-cisco-project) |
+| Tax Calculator | Python | [Repository](https://github.com/jamilcse17/TAX-CALCULATOR-_IN-AI) |
+| ANTLR Parse Tree | Compiler development | [Repository](https://github.com/jamilcse17/antlr-parse-tree-by-jamil) |
+| Formula 1 Racing Database | Database | Portfolio |
+| Banking Management System | Software development | [Repository](https://github.com/jamilcse17/Bank_Mangament_System) |
+| 3D Car (OpenGL/GLUT) | Graphics | [Repository](https://github.com/jamilcse17/3d-car_glut-project-) |
+| Coffee Shop Chatbot | Software development | [Related presentation](https://github.com/jamilcse17/chatbot-by-jamil-ppt-slide) |
+| Airplane Ticket System | Software development | [Repository](https://github.com/jamilcse17/airplane-managent-system-) |
+| Arduino Robot Control Car | Embedded systems | [Repository](https://github.com/jamilcse17/robot-control-car) |
+| Casino Bid Game | C++ | [Related guessing game](https://github.com/jamilcse17/Casino_Guessing_Game) |
+| Carry Adder & Ripple Adder | Digital logic | [Related adder](https://github.com/jamilcse17/4-bit-high-speed-adder-) |
+| Firewall Setup | Network security | Portfolio |
+| 3D House (OpenGL/GLUT) | Graphics | [Repository](https://github.com/jamilcse17/3d-house) |
+| Finance | Web development | Portfolio |
+| Orizon | Web development | Portfolio |
+| Brawlhalla | Earlier application entry | Portfolio |
+| Summary | Web development | Portfolio |
+| Task Manager | Application | Portfolio |
+| Arrival | Web development | Portfolio |
 
-![Profile views](https://gpvc.arturio.dev/jamilcse17)  
+[View the full illustrated project catalogue](https://jamilcse17.github.io/Mahmud-Jamil-Portfolio/#projects)
 
+## Professional experience
 
+- **ICT Researcher**, MIT Sydney Lab | July 2025 – Present
+- **Student Mentor**, Melbourne Institute of Technology | March 2024 – May 2025
+- **Software Engineer**, Goinnovior Limited | May 2022 – June 2023
+- **Full Stack Web Developer**, Sikhbe Sobai | March 2020 – July 2021
 
+## Education
 
-- Suggested Github Profile READMEs should be beautiful or stand out in some way.
-- Make an individual pull request for each suggestion.
-- Can suggest for different categories.
-- Start the description with a capital and end with a full stop/period.
-- Can suggest for different categories as well.
-- Start the Name with a capital.
-- Check your spelling and grammar.
-- Make sure your text editor is set to remove trailing whitespace.
+- Master by Research in ICT — Melbourne Institute of Technology, Sydney (ongoing)
+- Master of Data Analytics (Software Engineering) — Melbourne Institute of Technology, Sydney
+- BSc in Computer Science & Engineering — East West University, Bangladesh
 
+## Certifications and affiliations
+
+CareerDC Industry Project Program (June 2025), Kaspersky Small Office Security, Kaspersky Industrial CyberSecurity, HackerRank C++ (Basic, Intermediate, Advanced and Gold Badge), HackerRank Python Bronze Badge.
+
+[View certificates](https://jamilcse17.github.io/Mahmud-Jamil-Portfolio/#certifications) · [Professional affiliations](https://jamilcse17.github.io/Mahmud-Jamil-Portfolio/#clients)
+
+## Connect
+
+I'm interested in data analytics, graduate software engineering, ICT analysis and IT support opportunities in Sydney, Australia.
+
+[Portfolio](https://jamilcse17.github.io/Mahmud-Jamil-Portfolio/) · [LinkedIn](https://www.linkedin.com/in/mahmudjamil/) · [Contact](https://jamilcse17.github.io/Mahmud-Jamil-Portfolio/#contact)
